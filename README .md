@@ -2,7 +2,7 @@
 
 An interactive **Excel dashboard** that analyses over **5 lakh (502,887) UPI transactions** across India, covering transaction volume, value, cashback, success rates, suspected fraud, and breakdowns by app, bank, state, status, and transaction type.
 
-![UPI Transaction Dashboard](images/dashboard.png)
+![UPI Transaction Dashboard](screenshots/dashboard.png)
 
 ---
 
