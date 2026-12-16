@@ -122,25 +122,12 @@ The workbook's `RAW DATA` sheet holds the transaction records with the following
 git clone https://github.com/<your-username>/<your-repo-name>.git
 ```
 
-> ⚠️ **Large file notice:** `UPI_TRANSACTIONS.xlsx` is roughly 90 MB. GitHub blocks files over 100 MB and warns above 50 MB, so consider using [Git LFS](https://git-lfs.com/) or hosting the file on Google Drive / OneDrive and linking it here.
-
----
-
 ## 🔮 Future Improvements
 
 - Add month-over-month and year-over-year comparisons
 - Deeper fraud analysis using `Risk_Score` and failure reasons
 - Age-group and device (Android vs. iOS) breakdowns
 - Rebuild the dashboard in Power BI or Tableau for web sharing
-
----
-
-## 👤 Author
-
-**Your Name**
-📧 your.email@example.com
-🔗 [LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
-
 ---
 
 ## 📄 License
